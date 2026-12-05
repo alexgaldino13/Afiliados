@@ -1,0 +1,13 @@
+{"evals": [
+ {"pergunta": "Qual comissão mínima para escolher produto?", "deve_conter": ["comissão ≥10%"], "fonte": "_CONHECIMENTO/notebooklm/lote1-afiliados-tiktok-amazon-dark.md"},
+ {"pergunta": "Qual a base obrigatória do vídeo de produto?", "deve_conter": ["Foto REAL do produto"], "fonte": "_CONHECIMENTO/notebooklm/lote1-afiliados-tiktok-amazon-dark.md"},
+ {"pergunta": "Qual a duração dos clipes?", "deve_conter": ["8–10 s"], "fonte": "_CONHECIMENTO/notebooklm/lote1-afiliados-tiktok-amazon-dark.md"},
+ {"pergunta": "Qual o CTA falado?", "deve_conter": ["carrinho laranja"], "fonte": "_CONHECIMENTO/notebooklm/lote1-afiliados-tiktok-amazon-dark.md"},
+ {"pergunta": "Quantos vídeos por produto antes de escalar?", "deve_conter": ["3–5 vídeos"], "fonte": "_CONHECIMENTO/notebooklm/lote1-afiliados-tiktok-amazon-dark.md"},
+ {"pergunta": "Qual o tamanho de lote para não falhar?", "deve_conter": ["25"], "fonte": "_CONHECIMENTO/notebooklm/lote1-afiliados-tiktok-amazon-dark.md"},
+ {"pergunta": "Quantos vídeos por dia para alcance?", "deve_conter": ["15–20 vídeos/dia"], "fonte": "_CONHECIMENTO/notebooklm/afiliado-low-ticket.md"},
+ {"pergunta": "O que bloqueia a conta no Meta Ads?", "deve_conter": ["link direto de afiliado no Meta Ads bloqueia"], "fonte": "_CONHECIMENTO/notebooklm/afiliado-low-ticket.md"},
+ {"pergunta": "Qual o cookie da Shopee?", "deve_conter": ["cookie 7"], "fonte": "_CONHECIMENTO/notebooklm/afiliado-low-ticket.md"},
+ {"pergunta": "ROI mínimo para escalar tráfego?", "deve_conter": ["1,5"], "fonte": "_CONHECIMENTO/notebooklm/afiliado-low-ticket.md"},
+ {"pergunta": "Pausar criativos quanto tempo satura?", "deve_conter": ["12–15 dias"], "fonte": "_CONHECIMENTO/notebooklm/afiliado-low-ticket.md"}
+]}

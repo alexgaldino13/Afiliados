@@ -1,0 +1,11 @@
+{"evals": [
+ {"pergunta": "Qual é a fonte da verdade antes de propor estratégia?", "deve_conter": ["fonte da verdade", "_CONHECIMENTO"], "fonte": "CLAUDE.md"},
+ {"pergunta": "Pode salvar arquivo fora de D:\\PROJETOS?", "deve_conter": ["Proibido salvar fora"], "fonte": "CLAUDE.md"},
+ {"pergunta": "Pode usar git add -A na raiz?", "deve_conter": ["git add -A"], "fonte": "CLAUDE.md"},
+ {"pergunta": "Qual o alvo do degrau N0 e a data?", "deve_conter": ["1ª venda atribuída", "31/10/2026"], "fonte": "Quem sou eu/09_NORTE.md"},
+ {"pergunta": "Quanto é o degrau N5?", "deve_conter": ["R$ 83 mil"], "fonte": "Quem sou eu/09_NORTE.md"},
+ {"pergunta": "Quando um degrau conta como batido?", "deve_conter": ["3 meses seguidos"], "fonte": "Quem sou eu/09_NORTE.md"},
+ {"pergunta": "Qual o hardware local e o limite de modelo?", "deve_conter": ["GTX 1050 Ti", "≤4B"], "fonte": "CLAUDE.md"},
+ {"pergunta": "Qual o foco operacional atual?", "deve_conter": ["Afiliados_VIRAIS", "publicar volume e medir venda"], "fonte": "CLAUDE.md"},
+ {"pergunta": "Que três coisas todo projeto precisa gerar?", "deve_conter": ["DINHEIRO", "AUTOMAÇÃO", "ATIVO"], "fonte": "Quem sou eu/06_ROTINA_E_METODO.md"}
+]}

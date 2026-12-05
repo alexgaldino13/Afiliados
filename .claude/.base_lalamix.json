@@ -1,0 +1,22 @@
+{
+ "agents/auditor.md": "713152ce1a7f0f695dc9f4c5a12e825a632e4ed7a31e16de9b9ba50ab7441230",
+ "agents/controller.md": "8fcb319cc355cbc79325387bb932a66db6063e6712cb4e55ea2578aa3e1d442f",
+ "agents/cost-auditor.md": "6cbb3523d5be0f9b22a00a79ae07d4253389e41de98abcecf16a16b09ace7842",
+ "agents/executor.md": "e75a84767d0c004fa2262f3208f1999341891d792e2906c901033c7c8025a099",
+ "agents/publisher.md": "8a70bc2ad18aae4279634fd4c1d9fd16f06631eb0056a9ec0c55d4fffa8e3a9f",
+ "agents/security-reviewer.md": "b83f99dfb95b1ae5ccb80d2ca34108b3ebee87edd030444397acccc37862cc11",
+ "agents/social.md": "01d120eccced2d658abdc95c0729a6e4ef4102a8e17cc63792ab7744535f1959",
+ "agents/worker-cheap.md": "363436bc8bd0cea8f779c8c0c9399b9a05ae084dce480df95c3e344ac9ed1edf",
+ "commands/ideia.md": "b98d5df490b19c7c547a16facf3406f3c782cf459ffbe31d52bef222cb8d03f1",
+ "commands/status.md": "544e74af69bcd609ef29e942626c009fc8f3254e1ef4c09cf81e8ec68ddd57cd",
+ "skills/afiliados-achadinhos/SKILL.md": "e95db8c362fe5ae67732e01f45a81d0cc0763d0bb9f51e1d36fe9e36d214e992",
+ "skills/afiliados-achadinhos/evals.json": "a917ef3beeba5bc55fca77e6d53b2a19a5e28a8bf88f9d42954bb6bf3d7e93d4",
+ "skills/context-budget/LICENSE-ECC.txt": "326146379f01bb137c0a5d3c54770c1aa31076705c8b88a7f6b26a460f6221b2",
+ "skills/context-budget/ORIGEM.md": "1c05c03d585f45c2e446d6bede9b75a980e6d680b658aaedbce251a2878c0b57",
+ "skills/context-budget/SKILL.md": "85a7d0d5296406a4496fbc7bd2b0fe41c8f925df0c89c7710a1ac69fe02bda33",
+ "skills/find-skills/SKILL.md": "61b92733bdaa614a16a6942040b9c6fc2f96e08f0b9773609d92c2fe11eaf829",
+ "skills/lalamix-contexto/SKILL.md": "4d9cf25f02505a894bd1fe1181d7ad62887a6f30d9838f8161b85ac0e509a87a",
+ "skills/lalamix-contexto/evals.json": "b51d3b9b0a404b67e8a60c6acf2d1133574d39c4148a61f648652234b635770f",
+ "skills/tiktok-shop/SKILL.md": "96c9e13364c0603b27e9a84a6dbd1272aa683527de399074d272433d62487380",
+ "skills/tiktok-shop/evals.json": "58e99527981d839668a119944e0109a9daa7dff563f2e58f7eeb43915480800c"
+}

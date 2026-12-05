@@ -1,0 +1,12 @@
+{"evals": [
+ {"pergunta": "Quantos seguidores liberam o TikTok Shop?", "deve_conter": ["basta 1000 seguidores"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Qual personagem cresce rápido sem assustar?", "deve_conter": ["o tal do fazendeiro"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Quais as duas ferramentas grátis do Google?", "deve_conter": ["Gemini e o Google Flow"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Qual a proporção de tela?", "deve_conter": ["formato 9x16"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Qual nicho mais vende?", "deve_conter": ["roupas femininas"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Os R$ 150 são por dia?", "deve_conter": ["investimento TOTAL inicial"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Qual erro fez a campanha perder escala?", "deve_conter": ["sem subir novos criativos"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Qual o tamanho do roteiro?", "deve_conter": ["25-30 palavras"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop-respostas.md"},
+ {"pergunta": "Postar logo após criar a conta?", "deve_conter": ["prejudicar o alcance"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop.md"},
+ {"pergunta": "Resultado comprovado em dashboard?", "deve_conter": ["R$ 112.147,77"], "fonte": "_CONHECIMENTO/notebooklm/tiktok-shop.md"}
+]}
